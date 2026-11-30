@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+    		<meta charset="UTF-8">
 
+    		<meta name="viewport"
+          		content="width=device-width, initial-scale=1.0">
+
+    		<meta name="referrer"
+          		content="strict-origin-when-cross-origin">
+
+    		<title>HTML test tab</title>
+		</head>
+		
+		<body style="background-color:#012c3d ; font-family: Segoe UI; color: white">
+			<h1 style="background-color:#78bdc4 ; color:white ; font-size:50px ; text-align: center ; border-radius:20px" align="center">
+				TAB CODE INPUT TEST
+			</h1>
+			<h2 style="color: white ;">
+				1.AUDIO IMPORT
+			</h2>
+			<p>
+				We use the structure "&lt;audio src="link audio" alt="description";&gt" to import the audio we wanted to.<br>
+				But, seniors usually use the structure [ "&lt;audio controls:&gt" and next to that in new line is "&lt;source src="link audio" type="......."&gt"].
+			</p>
+			<audio controls>
+				<source src="C:\Users\Tri Nhan\Music\album1\Điểm Đến Cuối Cùng.mp3" type="mp3/mpeg">
+			</audio>
+			<p>This is what will appears if we put the right structure to input audio.
+			<hr>
+			<h2>2.IFRAMES IMPORT</h2>
+			<p>an example of iframe structures:
+				&lt;iframe
+    				width="560"
+    				height="315"
+    				src="https://www.youtube.com/embed/VIDEO_ID"
+    				title="example"
+    				allowfullscreen&gt;
+				&lt;/iframe&gt;
+			</p>
+			<div align="center">
+				<iframe
+    				width="550px"
+    				height="330px"
+    				src="https://www.youtube.com/embed/UdtkrPJB9P0"
+    				title="Video minh họa"
+    				frameborder="0"
+    				allowfullscreen>
+				</iframe>
+			</div>
+			<p> sometimes, the iframes won't load the video or the mp3 or ....... becuase of the lack of a code line:<br>
+				[&ltmeta name="referrer"
+          		<br>&#160&#160&#160&#160content="strict-origin-when-cross-origin&gt]
+          	</p>
+          	<p style="color:#9900f8">
+          		Function: Determines how the browser sends source information (Referrer) when accessing another website.
+				<br>- Same website: The full URL of the source page may be sent.
+				<br>- Different website: Only the domain name is sent; the specific path is not included.
+			</p>
+			<pre>Indeed, I used this code to make the video you see above:
+				
+				&lt;div align="center"&gt;
+    					&lt;iframe
+        					width="550px"<br>
+        					height="330px"<br>
+        					src="https://www.youtube.com/embed/UdtkrPJB9P0"<br>
+        					title="Video minh họa"<br>
+        					frameborder="0"<br>
+        					allowfullscreen&gt;
+    					&lt;/iframe&gt;
+				&lt;/div&gt;
+			</pre>
+		</body>
+	</html>
